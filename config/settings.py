@@ -38,7 +38,7 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "catalog",
-    'shop',
+    "shop",
 ]
 
 MIDDLEWARE = [
@@ -77,9 +77,9 @@ WSGI_APPLICATION = "config.wsgi.application"
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.postgresql",
-        "NAME": "django_project",      # имя базы, к которой ты подключался
-        "USER": "postgres",           # пользователь
-        "PASSWORD": "186000Mmpassword", # твой пароль
+        "NAME": "django_project",  # имя базы, к которой ты подключался
+        "USER": "postgres",  # пользователь
+        "PASSWORD": "186000Mmpassword",  # твой пароль
         "HOST": "127.0.0.1",
         "PORT": "5432",
     }
@@ -133,5 +133,5 @@ MAILERS = {
 
 
 # Media files (Uploaded images)
-MEDIA_URL = '/media/'
-MEDIA_ROOT = BASE_DIR / 'media'
+MEDIA_URL = "/media/"
+MEDIA_ROOT = BASE_DIR / "media"
