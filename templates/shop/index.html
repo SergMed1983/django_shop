@@ -1,0 +1,23 @@
+{% extends 'shop/base.html' %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+    <h1>Добро пожаловать в магазин!</h1>
+
+    <div class="products">
+        {% for product in products %}
+            <div style="border: 1px solid #ccc; padding: 10px; margin: 10px; display: inline-block; width: 250px; vertical-align: top;">
+                <h2>{{ product.name }}</h2>
+                <p><b>Цена:</b> {{ product.price }} руб.</p>
+                <p>{{ product.description|truncatechars:100 }}</p>
+                {% if product.image %}
+                    <img src="{{ product.image.url }}" alt="{{ product.name }}" style="max-width: 100%;">
+                {% endif %}
+                <p><a href="{% url 'shop:product_detail' product.pk %}">Подробнее</a></p>
+            </div>
+        {% empty %}
+            <p>Товаров пока нет. Добавьте их через админку!</p>
+        {% endfor %}
+    </div>
+{% endblock %}
