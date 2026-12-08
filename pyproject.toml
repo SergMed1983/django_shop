@@ -1,0 +1,17 @@
+[tool.black]
+line-length = 100
+exclude = '''
+/(
+    \.venv
+  | migrations
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 100
+skip = [".venv", "migrations"]
+
+[tool.mypy]
+ignore_missing_imports = true
+exclude = ["migrations", ".venv"]

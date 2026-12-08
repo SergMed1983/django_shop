@@ -15,4 +15,3 @@
 4. Установить зависимости: `pip install -r requirements.txt`
 5. Применить миграции: `python manage.py migrate`
 6. Запустить сервер: `python manage.py runserver`
-7. 
