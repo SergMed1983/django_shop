@@ -1,0 +1,13 @@
+[
+{
+  "model": "catalog.product",
+  "pk": 1,
+  "fields": {
+    "name": "Смартфон",
+    "description": "Хороший телефон",
+    "price": "15000.00",
+    "image": "products/phone.jpg",
+    "category": 1
+  }
+}
+]
